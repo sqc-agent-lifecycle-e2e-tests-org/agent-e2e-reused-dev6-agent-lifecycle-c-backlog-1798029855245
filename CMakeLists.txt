@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(agent_lifecycle_c LANGUAGES C)
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+file(GLOB SOURCES CONFIGURE_DEPENDS "src/*.c")
+add_library(agent_lifecycle_c OBJECT ${SOURCES})
+target_compile_options(agent_lifecycle_c PRIVATE -Wall -Wextra)
